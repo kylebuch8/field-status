@@ -1,0 +1,15 @@
+services:
+  field-monitor:
+    build: .
+    container_name: field-status-monitor
+    restart: unless-stopped
+    volumes:
+      # Mount config files (read-only)
+      - ./config.json:/app/config.json:ro
+      - ./.env:/app/.env:ro
+      # Persist status file
+      - ./field_status.json:/app/field_status.json
+    environment:
+      - TZ=America/New_York
+    # Override default command if needed
+    # command: ["python", "run_monitor.py", "--interval", "10"]

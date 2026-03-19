@@ -1,0 +1,34 @@
+# Status tracking file
+field_status.json
+
+# Environment variables (contains credentials)
+.env
+
+# Config with personal email address
+config.json
+
+# LaunchAgent plist (contains personal paths)
+com.fieldstatus.monitor.plist
+
+# Local Claude settings (personal permissions)
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

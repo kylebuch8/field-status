@@ -1,0 +1,22 @@
+[Unit]
+Description=Bond Park Field 5 Status Monitor (One-shot)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# Remove container after it exits
+ExecStartPre=-/usr/bin/podman rm -f field-status-monitor-oneshot
+# Run the container with single check mode
+ExecStart=/usr/bin/podman run \
+  --name field-status-monitor-oneshot \
+  --rm \
+  -v %h/Documents/development/field-status/config.json:/app/config.json:ro \
+  -v %h/Documents/development/field-status/.env:/app/.env:ro \
+  -v %h/Documents/development/field-status/field_status.json:/app/field_status.json:rw \
+  -e TZ=America/New_York \
+  field-status-monitor \
+  python monitor.py
+
+[Install]
+WantedBy=default.target
