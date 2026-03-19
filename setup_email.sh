@@ -19,7 +19,7 @@ if [ -f .env ]; then
 fi
 
 # Get Gmail address
-read -p "Enter your Gmail address (e.g., kylebuch8@gmail.com): " GMAIL_ADDRESS
+read -p "Enter your Gmail address (e.g., your-email@gmail.com): " GMAIL_ADDRESS
 
 # Get App Password
 echo ""

@@ -41,9 +41,9 @@ cp .env.example .env
 Then edit `.env` with your credentials:
 ```bash
 # Email Configuration
-SMTP_USER=kylebuch8@gmail.com
+SMTP_USER=your-email@gmail.com
 SMTP_PASSWORD=abcdefghijklmnop
-EMAIL_TO=kylebuch8@gmail.com
+EMAIL_TO=your-email@gmail.com
 ```
 
 Replace `abcdefghijklmnop` with your actual app password from Step 2.
@@ -77,7 +77,7 @@ Edit your `.env`:
 ```bash
 SMTP_USER=your-email@outlook.com
 SMTP_PASSWORD=your-password
-EMAIL_TO=kylebuch8@gmail.com
+EMAIL_TO=your-email@gmail.com
 ```
 
 And update `config.json`:
@@ -88,7 +88,7 @@ And update `config.json`:
     "smtp_server": "smtp-mail.outlook.com",
     "smtp_port": 587,
     "from_email": "your-email@outlook.com",
-    "to_email": "kylebuch8@gmail.com"
+    "to_email": "your-email@gmail.com"
   }
 }
 ```
@@ -101,7 +101,7 @@ Edit your `.env`:
 ```bash
 SMTP_USER=your-email@yahoo.com
 SMTP_PASSWORD=your-yahoo-app-password
-EMAIL_TO=kylebuch8@gmail.com
+EMAIL_TO=your-email@gmail.com
 ```
 
 And update `config.json`:
@@ -112,7 +112,7 @@ And update `config.json`:
     "smtp_server": "smtp.mail.yahoo.com",
     "smtp_port": 587,
     "from_email": "your-email@yahoo.com",
-    "to_email": "kylebuch8@gmail.com"
+    "to_email": "your-email@gmail.com"
   }
 }
 ```
